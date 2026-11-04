@@ -1,0 +1,24 @@
+taxon,species,mass_kg,source
+Urocyon cinereoargenteus,Gray fox,3.83,PanTHERIA 5-1_AdultBodyMass_g
+Pekania pennanti,Fisher,3.75,PanTHERIA (as Martes pennanti)
+Felis catus,Domestic cat,2.88,PanTHERIA
+Lynx rufus,Bobcat,6.37,PanTHERIA
+Lycalopex culpaeus,Culpeo,8.62,PanTHERIA
+Canis latrans,Coyote,11.99,PanTHERIA
+Papio anubis,Olive baboon,17.73,PanTHERIA
+Canis lupus,Gray wolf,31.76,PanTHERIA
+Canis familiaris,Livestock guardian dog,40.0,"breed standard, Romanian shepherd dogs and Maremma 35 to 45 kg"
+Ovis aries,Domestic sheep,39.10,PanTHERIA
+Capra hircus,Feral goat,47.39,PanTHERIA
+Puma concolor,Cougar,53.95,PanTHERIA
+Panthera pardus,Leopard,52.40,PanTHERIA
+Ovis canadensis,Bighorn sheep,74.64,PanTHERIA
+Odocoileus hemionus,Mule deer,84.56,PanTHERIA
+Rangifer tarandus,Reindeer and caribou,109.09,PanTHERIA
+Tremarctos ornatus,Andean bear,123.18,PanTHERIA
+Cervus elaphus,Elk,240.87,PanTHERIA
+Cervus canadensis,Elk,240.87,PanTHERIA (as Cervus elaphus)
+Equus ferus,Feral horse,403.60,PanTHERIA (as Equus caballus)
+Alces alces,Moose,461.90,PanTHERIA
+Canis,Livestock guardian dog,40.0,"breed standard, Maremma 30 to 45 kg (taxon filed as genus only)"
+Antilocapra americana,Pronghorn,47.45,PanTHERIA

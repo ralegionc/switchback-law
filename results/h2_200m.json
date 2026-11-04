@@ -1,0 +1,14 @@
+{
+ "n_species": 3,
+ "species": [
+  "Bobcat",
+  "Domestic sheep",
+  "Elk"
+ ],
+ "slope": -0.02405248566190005,
+ "intercept": -0.678745421458468,
+ "slope_lo": -0.09502488578983863,
+ "slope_hi": 0.027129214505456793,
+ "p_slope_ge0": 0.1960352422907489,
+ "h2_supported": false
+}

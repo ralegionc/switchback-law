@@ -1,0 +1,76 @@
+{
+ "H0": {
+  "g_cal": NaN,
+  "ci": [
+   0.6,
+   0.6
+  ],
+  "pass": false
+ },
+ "H3": {
+  "note": "g_cal is undefined for T1-T3 hikers (observed climb below the calibrated range); not testable as registered"
+ },
+ "H1": {
+  "eligible": [
+   "Bighorn sheep",
+   "Bobcat",
+   "Domestic cat",
+   "Domestic sheep",
+   "Elk",
+   "Gray wolf",
+   "Livestock guardian dog",
+   "Moose",
+   "Olive baboon"
+  ],
+  "interior": [
+   "Bighorn sheep",
+   "Domestic cat",
+   "Moose"
+  ]
+ },
+ "H2": {
+  "n_species": 3,
+  "slope": 0.01562220908382209,
+  "ci": [
+   -0.042919429347809956,
+   0.09547110643137298
+  ],
+  "supported": false
+ },
+ "H4": {
+  "n_tortoises": 3,
+  "note": "too few tortoises with steep-option bout steps"
+ },
+ "sex": {
+  "Bobcat": {
+   "female": 0.14234839853294853,
+   "male": NaN,
+   "n_f": 12,
+   "n_m": 17,
+   "male_minus_female_ci": [
+    0.0,
+    0.49247841939584025
+   ]
+  },
+  "Livestock guardian dog": {
+   "female": NaN,
+   "male": NaN,
+   "n_f": 17,
+   "n_m": 32,
+   "male_minus_female_ci": [
+    -0.4266378341855449,
+    0.012095382817206431
+   ]
+  },
+  "Domestic cat": {
+   "female": 0.37231669080421004,
+   "male": 0.2952270649862816,
+   "n_f": 82,
+   "n_m": 82,
+   "male_minus_female_ci": [
+    -0.223967401810939,
+    0.06688920632540651
+   ]
+  }
+ }
+}

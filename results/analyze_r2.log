@@ -1,0 +1,104 @@
+{'group': 'hikers T1-T3', 'n_ind': 6634, 'n_bouts': 24848, 'n_steps': 275092, 'eligible': True, 'g_obs': 0.149, 'g_cal': nan, 'path_per_fix': 104.146, 'n_steep_option': 42299, 'b_up': np.float64(3.533), 'b_up2': np.float64(-13.497), 'b_up2_z': np.float64(-128.048), 'g_pref': np.float64(0.131), 'g_obs_lo': np.float64(0.146), 'g_obs_hi': np.float64(0.152), 'g_cal_lo': np.float64(0.6), 'g_cal_hi': np.float64(0.6), 'interior': False}
+{'group': 'hikers T4', 'n_ind': 1445, 'n_bouts': 5883, 'n_steps': 62966, 'eligible': True, 'g_obs': 0.181, 'g_cal': nan, 'path_per_fix': 98.325, 'n_steep_option': 13037, 'b_up': np.float64(2.49), 'b_up2': np.float64(-8.181), 'b_up2_z': np.float64(-53.235), 'g_pref': np.float64(0.152), 'g_obs_lo': np.float64(0.172), 'g_obs_hi': np.float64(0.192), 'g_cal_lo': np.float64(0.6), 'g_cal_hi': np.float64(0.6), 'interior': False}
+{'group': 'hikers T5-T6', 'n_ind': 986, 'n_bouts': 3712, 'n_steps': 38550, 'eligible': True, 'g_obs': 0.197, 'g_cal': nan, 'path_per_fix': 95.193, 'n_steep_option': 8243, 'b_up': np.float64(1.606), 'b_up2': np.float64(-5.703), 'b_up2_z': np.float64(-34.468), 'g_pref': np.float64(0.141), 'g_obs_lo': np.float64(0.189), 'g_obs_hi': np.float64(0.206), 'g_cal_lo': np.float64(0.6), 'g_cal_hi': np.float64(0.6), 'interior': False}
+{'group': 'hikers T1', 'n_ind': 544, 'n_bouts': 1344, 'n_steps': 18608, 'eligible': True, 'g_obs': 0.109, 'g_cal': nan, 'path_per_fix': 124.916, 'n_steep_option': 1236, 'b_up': np.float64(3.057), 'b_up2': np.float64(-20.858), 'b_up2_z': np.float64(-28.578), 'g_pref': np.float64(0.073), 'g_obs_lo': np.float64(0.098), 'g_obs_hi': np.float64(0.118), 'g_cal_lo': np.float64(0.6), 'g_cal_hi': np.float64(0.6), 'interior': False}
+{'group': 'hikers T2', 'n_ind': 2723, 'n_bouts': 9660, 'n_steps': 110084, 'eligible': True, 'g_obs': 0.137, 'g_cal': nan, 'path_per_fix': 106.885, 'n_steep_option': 14404, 'b_up': np.float64(3.804), 'b_up2': np.float64(-16.08), 'b_up2_z': np.float64(-83.066), 'g_pref': np.float64(0.118), 'g_obs_lo': np.float64(0.133), 'g_obs_hi': np.float64(0.141), 'g_cal_lo': np.float64(0.6), 'g_cal_hi': np.float64(0.6), 'interior': False}
+{'group': 'hikers T3', 'n_ind': 3367, 'n_bouts': 13844, 'n_steps': 146400, 'eligible': True, 'g_obs': 0.158, 'g_cal': nan, 'path_per_fix': 101.42, 'n_steep_option': 26659, 'b_up': np.float64(4.005), 'b_up2': np.float64(-12.989), 'b_up2_z': np.float64(-99.571), 'g_pref': np.float64(0.154), 'g_obs_lo': np.float64(0.155), 'g_obs_hi': np.float64(0.162), 'g_cal_lo': np.float64(0.6), 'g_cal_hi': np.float64(0.6), 'interior': False}
+{'group': 'hikers T5', 'n_ind': 729, 'n_bouts': 2789, 'n_steps': 29212, 'eligible': True, 'g_obs': 0.19, 'g_cal': nan, 'path_per_fix': 95.457, 'n_steep_option': 6310, 'b_up': np.float64(1.703), 'b_up2': np.float64(-6.41), 'b_up2_z': np.float64(-31.648), 'g_pref': np.float64(0.133), 'g_obs_lo': np.float64(0.18), 'g_obs_hi': np.float64(0.199), 'g_cal_lo': np.float64(0.6), 'g_cal_hi': np.float64(0.6), 'interior': False}
+{'group': 'hikers T6', 'n_ind': 257, 'n_bouts': 923, 'n_steps': 9338, 'eligible': True, 'g_obs': 0.236, 'g_cal': nan, 'path_per_fix': 93.957, 'n_steep_option': 1933, 'b_up': np.float64(1.687), 'b_up2': np.float64(-4.327), 'b_up2_z': np.float64(-15.412), 'g_pref': np.float64(0.195), 'g_obs_lo': np.float64(0.213), 'g_obs_hi': np.float64(0.255), 'g_cal_lo': np.float64(0.6), 'g_cal_hi': np.float64(0.6), 'interior': False}
+{'group': 'Bighorn sheep', 'n_ind': 5, 'n_bouts': 239, 'n_steps': 2215, 'eligible': True, 'g_obs': 0.455, 'g_cal': 0.297, 'path_per_fix': 49.851, 'n_steep_option': 330, 'b_up': np.float64(3.387), 'b_up2': np.float64(-2.997), 'b_up2_z': np.float64(-5.714), 'g_pref': np.float64(0.565), 'g_obs_lo': np.float64(0.27), 'g_obs_hi': np.float64(0.482), 'g_cal_lo': np.float64(0.127), 'g_cal_hi': np.float64(0.332), 'interior': True, 'mass_kg': 74.64}
+{'group': 'Bobcat', 'n_ind': 29, 'n_bouts': 3103, 'n_steps': 25964, 'eligible': True, 'g_obs': 0.317, 'g_cal': 0.106, 'path_per_fix': 69.71, 'n_steep_option': 74, 'b_up': np.float64(4.055), 'b_up2': np.float64(-10.052), 'b_up2_z': np.float64(-18.255), 'g_pref': np.float64(0.202), 'g_obs_lo': np.float64(0.21), 'g_obs_hi': np.float64(0.402), 'g_cal_lo': np.float64(0.103), 'g_cal_hi': np.float64(0.6), 'interior': False, 'mass_kg': 6.37}
+{'group': 'Domestic cat', 'n_ind': 167, 'n_bouts': 937, 'n_steps': 9942, 'eligible': True, 'g_obs': 0.435, 'g_cal': 0.346, 'path_per_fix': 33.453, 'n_steep_option': 237, 'b_up': np.float64(5.581), 'b_up2': np.float64(-5.889), 'b_up2_z': np.float64(-10.593), 'g_pref': np.float64(0.474), 'g_obs_lo': np.float64(0.329), 'g_obs_hi': np.float64(0.487), 'g_cal_lo': np.float64(0.237), 'g_cal_hi': np.float64(0.405), 'interior': True, 'mass_kg': 2.88}
+{'group': 'Domestic sheep', 'n_ind': 12, 'n_bouts': 339, 'n_steps': 3302, 'eligible': True, 'g_obs': nan, 'g_cal': nan, 'path_per_fix': 62.592, 'n_steep_option': 17, 'b_up': np.float64(6.944), 'b_up2': np.float64(-22.903), 'b_up2_z': np.float64(-11.94), 'g_pref': np.float64(0.152), 'g_obs_lo': np.float64(0.16), 'g_obs_hi': np.float64(0.16), 'g_cal_lo': np.float64(0.6), 'g_cal_hi': np.float64(0.6), 'interior': False, 'mass_kg': 39.1}
+{'group': 'Elk', 'n_ind': 76, 'n_bouts': 7093, 'n_steps': 148581, 'eligible': True, 'g_obs': 0.222, 'g_cal': nan, 'path_per_fix': 151.772, 'n_steep_option': 1320, 'b_up': np.float64(3.809), 'b_up2': np.float64(-12.314), 'b_up2_z': np.float64(-46.628), 'g_pref': np.float64(0.155), 'g_obs_lo': np.float64(0.188), 'g_obs_hi': np.float64(0.265), 'g_cal_lo': np.float64(0.6), 'g_cal_hi': np.float64(0.6), 'interior': False, 'mass_kg': 240.87}
+{'group': 'Fisher', 'n_ind': 1, 'n_bouts': 29, 'n_steps': 395, 'eligible': False, 'g_obs': nan, 'g_cal': nan, 'path_per_fix': 51.255, 'n_steep_option': 0, 'b_up': np.float64(4.268), 'b_up2': np.float64(-10.25), 'b_up2_z': np.float64(-1.65), 'g_pref': np.float64(0.208), 'mass_kg': 3.75}
+{'group': 'Gray fox', 'n_ind': 1, 'n_bouts': 69, 'n_steps': 518, 'eligible': False, 'g_obs': nan, 'g_cal': nan, 'path_per_fix': 64.861, 'n_steep_option': 23, 'b_up': np.float64(0.268), 'b_up2': np.float64(-0.768), 'b_up2_z': np.float64(-0.352), 'g_pref': np.float64(0.175), 'mass_kg': 3.83}
+{'group': 'Gray wolf', 'n_ind': 9, 'n_bouts': 1443, 'n_steps': 29489, 'eligible': True, 'g_obs': 0.237, 'g_cal': nan, 'path_per_fix': 530.485, 'n_steep_option': 630, 'b_up': np.float64(0.532), 'b_up2': np.float64(-5.062), 'b_up2_z': np.float64(-12.542), 'g_pref': np.float64(0.053), 'g_obs_lo': np.float64(0.196), 'g_obs_hi': np.float64(0.298), 'g_cal_lo': np.float64(0.6), 'g_cal_hi': np.float64(0.6), 'interior': False, 'mass_kg': 31.76}
+{'group': 'Livestock guardian dog', 'n_ind': 50, 'n_bouts': 3959, 'n_steps': 49647, 'eligible': True, 'g_obs': 0.257, 'g_cal': nan, 'path_per_fix': 76.109, 'n_steep_option': 145, 'b_up': np.float64(4.642), 'b_up2': np.float64(-9.385), 'b_up2_z': np.float64(-23.544), 'g_pref': np.float64(0.247), 'g_obs_lo': np.float64(0.192), 'g_obs_hi': np.float64(0.313), 'g_cal_lo': np.float64(0.6), 'g_cal_hi': np.float64(0.6), 'interior': False, 'mass_kg': 40.0}
+{'group': 'Moose', 'n_ind': 16, 'n_bouts': 1503, 'n_steps': 22793, 'eligible': True, 'g_obs': 0.513, 'g_cal': 0.391, 'path_per_fix': 43.378, 'n_steep_option': 1699, 'b_up': np.float64(1.711), 'b_up2': np.float64(-0.915), 'b_up2_z': np.float64(-6.715), 'g_pref': np.float64(0.935), 'g_obs_lo': np.float64(0.425), 'g_obs_hi': np.float64(0.554), 'g_cal_lo': np.float64(0.295), 'g_cal_hi': np.float64(0.453), 'interior': True, 'mass_kg': 461.9}
+{'group': 'Mule deer', 'n_ind': 1, 'n_bouts': 20, 'n_steps': 290, 'eligible': False, 'g_obs': nan, 'g_cal': nan, 'path_per_fix': 22.021, 'n_steep_option': 2, 'b_up': np.float64(8.743), 'b_up2': np.float64(-29.73), 'b_up2_z': np.float64(-3.393), 'g_pref': np.float64(0.147), 'mass_kg': 84.56}
+{'group': 'Olive baboon', 'n_ind': 6, 'n_bouts': 1341, 'n_steps': 36080, 'eligible': True, 'g_obs': nan, 'g_cal': nan, 'path_per_fix': 93.627, 'n_steep_option': 15, 'b_up': np.float64(12.166), 'b_up2': np.float64(-32.809), 'b_up2_z': np.float64(-25.532), 'g_pref': np.float64(0.185), 'g_obs_lo': np.float64(0.563), 'g_obs_hi': np.float64(0.569), 'g_cal_lo': np.float64(0.6), 'g_cal_hi': np.float64(0.6), 'interior': False, 'mass_kg': 17.73}
+D:\Useful\Github Uploads\switchback-law\src\analyze_r2.py:126: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
+  fit = sp[sp["eligible"] & sp["interior"].fillna(False).astype(bool)]
+{
+ "H0": {
+  "g_cal": NaN,
+  "ci": [
+   0.6,
+   0.6
+  ],
+  "pass": false
+ },
+ "H3": {
+  "g_cal_T5T6": NaN,
+  "g_cal_T1T3": NaN,
+  "diff_ci": [
+   0.0,
+   0.0
+  ],
+  "supported": true
+ },
+ "H1": {
+  "eligible": [
+   "Bighorn sheep",
+   "Bobcat",
+   "Domestic cat",
+   "Domestic sheep",
+   "Elk",
+   "Gray wolf",
+   "Livestock guardian dog",
+   "Moose",
+   "Olive baboon"
+  ],
+  "interior": [
+   "Bighorn sheep",
+   "Domestic cat",
+   "Moose"
+  ]
+ },
+ "H2": {
+  "n_species": 3,
+  "slope": 0.01562220908382209,
+  "ci": [
+   -0.042919429347809956,
+   0.09547110643137298
+  ],
+  "supported": false
+ },
+ "H4": {
+  "n_tortoises": 3,
+  "note": "too few tortoises with steep-option bout steps"
+ },
+ "sex": {
+  "Bobcat": {
+   "female": 0.14234839853294853,
+   "male": NaN,
+   "n_f": 12,
+   "n_m": 17,
+   "male_minus_female_ci": [
+    0.0,
+    0.49247841939584025
+   ]
+  },
+  "Livestock guardian dog": {
+   "female": NaN,
+   "male": NaN,
+   "n_f": 17,
+   "n_m": 32,
+   "male_minus_female_ci": [
+    -0.4266378341855449,
+    0.012095382817206431
+   ]
+  },
+  "Domestic cat": {
+   "female": 0.37231669080421004,
+   "male": 0.2952270649862816,
+   "n_f": 82,
+   "n_m": 82,
+   "male_minus_female_ci": [
+    -0.223967401810939,
+    0.06688920632540651
+   ]
+  }
+ }
+}

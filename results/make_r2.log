@@ -1,0 +1,11 @@
+animals: 1,226,244 steps from 452 tracks (47s)
+   elevation done, 329,216 bout steps (512s)
+   done (676s)
+tortoises: 57,492 steps from 46 tracks (7s)
+   elevation done, 1,238 bout steps (15s)
+   done (15s)
+D:\Useful\Github Uploads\switchback-law\src\make_r2.py:68: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  "timestamp": pd.to_datetime(a[:, 2], utc=True, errors="coerce")})
+hikers: 1,563,242 steps from 9435 tracks (105s)
+   elevation done, 376,608 bout steps (1635s)
+   done (2088s)
